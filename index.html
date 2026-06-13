@@ -1,0 +1,347 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>LIN BOHAN | Student e-Portfolio</title> <style> :root{ --primary:#1565c0; --secondary:#42a5f5; --accent:#e3f2fd; --dark:#1e293b; --light:#f8fafc; --white:#ffffff; --shadow:0 10px 25px rgba(0,0,0,0.1); --radius:18px; }
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+background:var(--light);
+color:#333;
+line-height:1.7;
+}
+
+header{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:linear-gradient(135deg,var(--primary),var(--secondary));
+color:white;
+padding:40px 20px;
+}
+
+.hero{
+max-width:900px;
+}
+
+.hero h1{
+font-size:3rem;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:1.1rem;
+max-width:800px;
+margin:auto;
+}
+
+.hero-badge{
+display:inline-block;
+margin-top:20px;
+padding:10px 20px;
+background:rgba(255,255,255,0.2);
+border-radius:50px;
+backdrop-filter:blur(5px);
+}
+
+nav{
+position:sticky;
+top:0;
+z-index:1000;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.08);
+}
+
+.nav-container{
+max-width:1200px;
+margin:auto;
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+nav a{
+text-decoration:none;
+color:var(--dark);
+padding:18px 20px;
+font-weight:600;
+transition:0.3s;
+}
+
+nav a:hover{
+color:var(--primary);
+}
+
+section{
+max-width:1200px;
+margin:auto;
+padding:80px 20px;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:50px;
+}
+
+.section-title h2{
+color:var(--primary);
+font-size:2.2rem;
+margin-bottom:10px;
+}
+
+.info-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.info-card{
+background:white;
+padding:25px;
+border-radius:var(--radius);
+box-shadow:var(--shadow);
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+border-radius:var(--radius);
+overflow:hidden;
+box-shadow:var(--shadow);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card-content{
+padding:20px;
+}
+
+.card h3{
+color:var(--primary);
+margin-bottom:10px;
+}
+
+.card p{
+margin-bottom:12px;
+}
+
+iframe{
+width:100%;
+height:220px;
+border:none;
+}
+
+.github-btn{
+display:inline-block;
+text-decoration:none;
+background:var(--primary);
+color:white;
+padding:12px 20px;
+border-radius:8px;
+margin-top:10px;
+transition:0.3s;
+}
+
+.github-btn:hover
+
+.skills{
+display:flex;
+flex-wrap:wrap;
+gap:12px;
+justify-content:center;
+}
+
+.skill{
+background:var(--primary);
+color:white;
+padding:12px 18px;
+border-radius:30px;
+font-weight:600;
+}
+
+.reflection-box,
+.resource-box{
+background:white;
+padding:30px;
+border-radius:var(--radius);
+box-shadow:var(--shadow);
+}
+
+footer{
+background:var(--dark);
+color:white;
+text-align:center;
+padding:30px 20px;
+}
+
+@media(max-width:768px){
+.hero h1{
+font-size:2.2rem;
+}
+
+nav a{
+    padding:14px;
+    font-size:0.95rem;
+}
+
+.cards{
+    grid-template-columns:1fr;
+}
+
+}
+</style>
+
+</head> <body> <nav> <div class="nav-container"> <a href="#home">Home</a> <a href="#labs">Labs</a> <a href="#projects">Projects</a> <a href="#reflection">Reflection</a> <a href="#skills">Skills</a> <a href="#resources">Resources</a> </div> </nav> <header id="home"> <div class="hero"> <h1>LIN BOHAN</h1> <p> My name is Lin Bohan, and I am a computer science student at the National University of Malaysia (UKM). During my time at university, I focused on learning mobile application development and diligently completed every experiment and project assignment. I enjoy exploring new technologies and hope to improve my programming and development skills through continuous practice. </p> <div class="hero-badge"> SDG 4 — Quality Education | StudyBuddy </div> </div> </header> <section> <div class="section-title"> <h2>Student Information</h2> </div>
+<div class="info-grid">
+    <div class="info-card">
+        <h3>Name</h3>
+        <p>LIN BOHAN</p>
+    </div>
+
+    <div class="info-card">
+        <h3>Matric No</h3>
+        <p>A208142</p>
+    </div>
+
+    <div class="info-card">
+        <h3>Programme</h3>
+        <p>Information Technology</p>
+    </div>
+
+    <div class="info-card">
+        <h3>Instructor</h3>
+        <p>Pt-Izwan</p>
+    </div>
+
+    <div class="info-card">
+        <h3>SDG Focus</h3>
+        <p>
+            StudyBuddy supports SDG 4 (Quality Education). Fair and high-quality education empowers everyone to grow and motivates me to continue learning professional knowledge.
+        </p>
+    </div>
+</div>
+</section> <section id="labs"> <div class="section-title"> <h2>Laboratory Experiments</h2> </div>
+<div class="cards">
+
+    <article class="card">
+        <iframe src="https://www.youtube.com/embed/6FPKifVUJr0" title="Lab 1 UI Video"></iframe>
+        <div class="card-content">
+            <h3>Lab 1 — UI Design</h3>
+            <p>Focused on building mobile user interfaces and learning basic layout components.</p>
+            <p><strong>Reflection:</strong> This experiment allowed me to master basic mobile interface layout and component usage. I learned how to build simple and visually appealing application pages. The activity strengthened my understanding of UI structure and design principles.</p>
+        </div>
+    </article>
+
+    <article class="card">
+        <iframe src="https://www.youtube.com/embed/7CxvSaGTU00" title="Lab 2 Interaction Video"></iframe>
+        <div class="card-content">
+            <h3>Lab 2 — Interaction</h3>
+            <p>Implemented user interactions, event handling, and response logic.</p>
+            <p><strong>Reflection:</strong> I became familiar with different click and trigger interaction mechanisms. This lab helped me understand how user actions connect with program responses. It improved my ability to create interactive applications.</p>
+        </div>
+    </article>
+
+    <article class="card">
+        <iframe src="https://www.youtube.com/embed/biCpyJPBg9Q" title="Lab 3 Material Design Video"></iframe>
+        <div class="card-content">
+            <h3>Lab 3 — Material Design</h3>
+            <p>Applied Material Design principles to create modern mobile interfaces.</p>
+            <p><strong>Reflection:</strong> I learned the Material Design guidelines and standards used in Android development. Following these standards helped me create consistent and professional interfaces. It also improved the usability of my applications.</p>
+        </div>
+    </article>
+
+    <article class="card">
+        <iframe src="https://www.youtube.com/embed/whBHTUKqS4w" title="Lab 4 Navigation Video"></iframe>
+        <div class="card-content">
+            <h3>Lab 4 — Navigation</h3>
+            <p>Built multi-page applications with navigation and screen transitions.</p>
+            <p><strong>Reflection:</strong> I mastered page transitions and navigation frameworks. This lab taught me how to organize applications with multiple screens effectively. It laid the foundation for larger projects.</p>
+        </div>
+    </article>
+
+    <article class="card">
+        <iframe src="https://www.youtube.com/embed/iVpvB5nECv0" title="Lab 5 Room Video"></iframe>
+        <div class="card-content">
+            <h3>Lab 5 — Room Database</h3>
+            <p>Implemented local database storage using the Room persistence library.</p>
+            <p><strong>Reflection:</strong> I learned how to use Room for local data storage. The experiment introduced me to mobile database concepts and CRUD operations. It improved my understanding of data persistence in Android applications.</p>
+        </div>
+    </article>
+
+</div>
+</section> <section id="projects"> <div class="section-title"> <h2>Projects</h2> </div>
+<div class="cards">
+
+    <article class="card">
+        <iframe src="https://www.youtube.com/embed/3pR8at0WJvk" title="Project 1 Video"></iframe>
+        <div class="card-content">
+            <h3>Project 1 — StudyBuddy</h3>
+            <p><strong>Problem Statement:</strong> Design a multi-page application for everyday use scenarios, implementing basic functions and page navigation effects.</p>
+            <p><strong>Reflection:</strong> I applied classroom navigation concepts in a real application. This project strengthened my understanding of page architecture and feature integration. It helped me gain confidence in building complete Android applications.</p>
+            <a class="github-btn" href="https://github.com/a208142-LINBOHAN/A208142_LINBOHAN_Project1_SDG4" target="_blank" rel="noopener">View on GitHub</a>
+        </div>
+    </article>
+
+    <article class="card">
+        <iframe src="https://www.youtube.com/embed/GFxa9NrW47o" title="Project 2 Video"></iframe>
+        <div class="card-content">
+            <h3>Project 2 — StudyBuddy</h3>
+            <p><strong>Problem Statement:</strong> Develop a comprehensive mobile application that integrates local databases, sensors, network interfaces, and cloud services.</p>
+            <p><strong>Reflection:</strong> This project enhanced my full-stack mobile development capabilities. I learned how to integrate Room, sensors, APIs, and cloud technologies into a single solution. It provided valuable experience in solving practical development challenges.</p>
+            <a class="github-btn" href="https://github.com/a208142-LINBOHAN/A208142_LINBOHAN_Project1_SDG4" target="_blank" rel="noopener">View on GitHub</a>
+        </div>
+    </article>
+
+</div>
+</section> <section id="reflection"> <div class="section-title"> <h2>Reflection & Learning Journey</h2> </div>
+<div class="reflection-box">
+    <p>
+        From creating basic interfaces to completing comprehensive projects, I learned mobile development step by step.
+        Each experiment introduced new concepts and helped me gradually become comfortable with practical development work.
+        During project implementation, I combined multiple technologies and encountered various challenges that required problem-solving and continuous improvement.
+    </p>
+    <br>
+    <p>
+        Overall, I not only mastered relevant development skills but also gained valuable practical experience.
+        The journey strengthened my confidence in mobile application development and motivated me to continue learning advanced technologies in the future.
+    </p>
+</div>
+</section> <section id="skills"> <div class="section-title"> <h2>Skills & Tech Stack</h2> </div>
+<div class="skills">
+    <div class="skill">Kotlin</div>
+    <div class="skill">Jetpack Compose</div>
+    <div class="skill">Room Database</div>
+    <div class="skill">Firebase Firestore</div>
+    <div class="skill">GPS</div>
+    <div class="skill">Android Studio</div>
+    <div class="skill">Material Design</div>
+    <div class="skill">Mobile Development</div>
+</div>
+</section> <section id="resources"> <div class="section-title"> <h2>Resources</h2> </div>
+<div class="resource-box">
+    <p>
+        The project uses Room and basic network libraries to support data storage and communication features.
+        During development, I frequently referred to documentation, online learning materials, and AI tools to troubleshoot coding and interface design issues.
+    </p>
+    <br>
+    <p>
+        These resources helped me improve development efficiency, understand technical concepts more effectively, and continuously enhance the quality of my applications.
+    </p>
+</div>
+</section> <footer> <p><strong>LIN BOHAN</strong> | Matric No: A208142 | 2026</p> <p>Student e-Portfolio — Mobile Application Development</p> </footer> </body> </html>
